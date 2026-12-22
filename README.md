@@ -2,8 +2,8 @@
 ### :✨Olá! Eu sou a Isa.✨:
 ### :✨Em processo de desenvolvimento✨:
 
-- ✨cursando Análise e Desenvolvimento de Sistemas✨
-- ✨Atualmente trabalhando como Analista Jr na Omie✨
+- ✨cursando Ciências da Computação✨
+- ✨Atualmente buscando uma nova oportunidade✨
 - ✨Pronouns: Ela/Dela✨
 
 ##
